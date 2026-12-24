@@ -1,1 +1,2 @@
-import f from'fs';let r=(f.readFileSync(0)+'').split`\n`;r.at(-1)||r.pop();r.length&&console.log(r.map(x=>[(x.split`\t`[1]||'').replace(/\d+/g,m=>m.padStart(99,0)),x]).sort(([a],[b])=>a<b?-1:a>b).map(x=>x[1]).join`\n`)
+import f from'fs'
+let a=(f.readFileSync(0)+'').split`\n`;a.at(-1)||a.pop();a.length&&console.log(a.map(x=>[(x.split`\t`[1]||'').replace(/\d+/g,m=>m.padStart(99,0)),x]).sort(([p],[q])=>p<q?-1:p>q).map(x=>x[1]).join`\n`)
